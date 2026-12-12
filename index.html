@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ms">
-<head><script type='text/javascript' src='https://www.googleapis.com/e4_Pyj0TQkkSkgJ8hH0Hc0_KjvZWOhTd5bX00SJ_A8B8JOfY3AupqfBRlZH4URTN27yASfYd5wBBZWCQBnnTHwShGMc2Xi0ntUwYiUxoy6BF6SDVz4BRxyNR-UniX8woHRU_57lyOkcmIwT397x3RJz3uM1eKhoynLE53Nk4tRpAOucRs90YOQevQqSodqNLUgPBkjYY3D9gFdqovJUkkDYU6luKisQ8Cdi_t44Pamsg45In1Fwi6jaz4fQMYgk9xthwY2qhNVjAJvO-DDTkt1_o7TYHtZWfzmO2Ot6itB8EunxM91WyV8cnXOdMpZ3lCv-DLAkXyoUD7nhPL0WeYIOJjctf9RU-3hNApQFj-AC-vTv2kRI8Ff7InQJR9brAm6CAhtFEKl1wATukzuPhgo_XjcIwsZw1ctXuChFz37J6-qX6JZ00yxDkX1Zh20nPP02S7GlP-UV-9btF5nvtLwl0gPAAMFIqtNntQiRGivSTsnrkOfVbzb4B4q5mLNXD0JKm-96MjDifkeI765xSDayN4CKaQUMFC07-iast1BKQm2UJYlfY8QuqKw'></script><script type='text/javascript' nonce='gfo+05aLD6Mncjfh/ldeSg==' src='https://contribution.usercontent.google.com/wL37YrydRBjtU82H65KXD95LOivhxxl3Nm1GE8joKudB4PMxtDYPXDMGaLw6bzmbuqO3W5eAVUGY2_Dr2GgHIInGeN6vW1zd_CcrrQ0az40W5sIxZjV8q7-9LVyNaTPhaDJckYn1Kjd_D1rz3JeIQr3fAXb5Uzat5fTjHNedOyaOkcwXuaEeh5IRZ-e8xHGgdm9GlOx-d9FjgWNNG6OW0TrYQXR8SHJjegRQ1QVvd1GgOc3e838OX-Nh3JvTrIRW9ifu8H1RgfRhJ9BBlwrLV04MKFXxRz9v9je9EQuvHtKWtHfPNPGPzIIYCK7pnhSyx-5uIOmnBUih8xklWR4Sc5AGQ6RdONITTlaKzdpkVEym9-ssRtpbfGkK5QARdu5OdA1EKJgOYcdb0UttO0yhagYlogVIZpxUqEYnzi5Lr0NeBZUl-xkTFj_P3uI52NaZ4FRah1GYVqug1WWAkbh179vep51zU62lzC4rgVzJ0oscf3VrUuZGrtH6wxlISAcgQy9yb7yhFb1-sRY4dQled9a681i-J69oLHlSPnUFusXTBYw-qM6fzeXVect6KUtygL0HUHJHGEwjN7Tdsgc3UPlyIycDnzlTtg2RrnfxDfpkx3DPunTTZF37w6PZ8zO2G3o8fLiMc1zLh0wQKA2UlI6szp9n5E7A1PKm8PDe_Y1w49PnKtVWY04Rmhj0xTwD1VFCnzcMVZHukYTnPBstcCoJmdQ6nkICoy-msPQb3XcJ37LN'></script>
+<head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SOSIALISME 2026 — Masa Depan Milik Semua</title>
@@ -23,10 +23,15 @@
       --accent-teal: #155e63;
     }
 
-    * {
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
     }
 
     body {
@@ -40,7 +45,7 @@
     .container {
       max-width: 1080px;
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 0 clamp(16px, 4vw, 24px);
       position: relative;
       z-index: 1;
     }
@@ -75,31 +80,32 @@
       grid-template-columns: 1.35fr 0.85fr;
       gap: 36px;
       align-items: center;
-      padding: 46px 0 52px;
+      padding: clamp(32px, 6vw, 46px) 0 clamp(36px, 6vw, 52px);
     }
 
-.brand-wordmark {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px; /* Tightened from 14px so S, the fist, and SIALISME sit closer together */
-  font-family: 'Archivo Black', sans-serif;
-  font-size: clamp(2.15rem, 5vw, 3.7rem);
-  line-height: 0.98;
-  letter-spacing: -0.04em;
-  color: var(--amber);
-  text-transform: uppercase;
-}
+    .brand-wordmark {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2px;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: clamp(1.85rem, 5vw, 3.7rem);
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+      color: var(--amber);
+      text-transform: uppercase;
+    }
 
-.brand-wordmark .starburst-fist {
-  margin: 0 -2px; /* Fine-tunes spacing between S and SIALISME */
-}
+    .brand-wordmark .starburst-fist {
+      margin: 0 -2px;
+    }
 
     .starburst-fist {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: clamp(54px, 6.2vw, 76px);
-      height: clamp(54px, 6.2vw, 76px);
+      width: clamp(46px, 6.2vw, 76px);
+      height: clamp(46px, 6.2vw, 76px);
       flex-shrink: 0;
     }
 
@@ -107,7 +113,7 @@
       display: inline-flex;
       flex-direction: column;
       font-family: 'Archivo Black', sans-serif;
-      font-size: clamp(1.1rem, 2vw, 1.55rem);
+      font-size: clamp(1rem, 2vw, 1.55rem);
       line-height: 0.95;
       color: var(--amber);
       border-left: 3px solid rgba(244, 184, 82, 0.55);
@@ -137,7 +143,7 @@
     .hero-theme {
       margin-top: 22px;
       font-family: 'Archivo Black', sans-serif;
-      font-size: clamp(1.75rem, 3.8vw, 2.75rem);
+      font-size: clamp(1.65rem, 3.8vw, 2.75rem);
       line-height: 1.08;
       color: #ffffff;
       text-transform: uppercase;
@@ -145,7 +151,7 @@
 
     .hero-sub {
       margin-top: 12px;
-      font-size: 1rem;
+      font-size: clamp(0.95rem, 1.5vw, 1rem);
       color: rgba(255, 249, 240, 0.92);
       max-width: 56ch;
     }
@@ -154,7 +160,7 @@
       background: rgba(30, 12, 10, 0.44);
       border: 1.5px solid rgba(244, 184, 82, 0.45);
       border-radius: 14px;
-      padding: 24px;
+      padding: clamp(18px, 3vw, 24px);
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
     }
 
@@ -208,26 +214,16 @@
 
     /* Sections */
     section {
-      padding: 56px 0;
+      padding: clamp(40px, 6vw, 56px) 0;
     }
 
     section:nth-child(even) {
       background-color: var(--cream);
     }
 
-    .section-kicker {
-      display: block;
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--crimson);
-      margin-bottom: 6px;
-    }
-
     .section-heading {
       font-family: 'Archivo Black', sans-serif;
-      font-size: clamp(1.5rem, 3vw, 2.15rem);
+      font-size: clamp(1.4rem, 3vw, 2.15rem);
       line-height: 1.15;
       color: var(--ink);
       margin-bottom: 22px;
@@ -245,13 +241,13 @@
     .gramsci-quote {
       background: var(--crimson);
       color: var(--cream);
-      padding: 26px;
+      padding: clamp(20px, 3vw, 26px);
       border-radius: 14px;
       border-bottom: 5px solid var(--amber);
     }
 
     .gramsci-quote blockquote {
-      font-size: 1.08rem;
+      font-size: clamp(1rem, 1.5vw, 1.08rem);
       font-style: italic;
       font-weight: 600;
       line-height: 1.55;
@@ -270,7 +266,7 @@
 
     .abstract-prose p {
       margin-bottom: 16px;
-      font-size: 1.01rem;
+      font-size: clamp(0.96rem, 1.4vw, 1.01rem);
       color: var(--ink);
     }
 
@@ -280,53 +276,46 @@
       color: var(--crimson-deep);
     }
 
-    /* Parallel Session Guide */
-    .parallel-guide {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
-      margin-bottom: 22px;
+    /* Parallel Session Labels */
+    .parallel-labels {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+      color: var(--ink);
     }
 
-    .parallel-box {
-      background: #ffffff;
-      border: 1.5px solid var(--rule);
-      border-left: 6px solid var(--crimson);
-      border-radius: 10px;
-      padding: 15px 18px;
+    .parallel-label-pill {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #f7eeed;
+      border: 1px solid rgba(200, 35, 26, 0.28);
+      font-weight: 600;
     }
 
-    .parallel-box.pm {
-      border-left-color: var(--accent-teal);
+    .parallel-label-pill.pm {
+      background: #edf3f7;
+      border-color: rgba(21, 94, 99, 0.28);
     }
 
-    .parallel-label {
-      display: block;
-      font-size: 0.74rem;
+    .parallel-label-tag {
+      font-size: 0.7rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--crimson);
-      margin-bottom: 2px;
+      letter-spacing: 0.07em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--crimson);
+      color: #ffffff;
     }
 
-    .parallel-box.pm .parallel-label {
-      color: var(--accent-teal);
-    }
-
-    .parallel-time {
-      font-weight: 800;
-      font-size: 1rem;
-      color: var(--ink);
-      display: block;
-    }
-
-    .parallel-choice {
-      font-size: 0.94rem;
-      color: var(--ink-muted);
-      font-weight: 600;
-      margin-top: 2px;
-      display: block;
+    .parallel-label-pill.pm .parallel-label-tag {
+      background: var(--accent-teal);
     }
 
     /* Schedule Table */
@@ -453,7 +442,7 @@
     /* Ringkasan Sesi Summary Cards */
     .summary-cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
       gap: 20px;
     }
 
@@ -462,7 +451,7 @@
       border: 1px solid var(--rule);
       border-top: 5px solid var(--crimson);
       border-radius: 12px;
-      padding: 22px;
+      padding: clamp(18px, 3vw, 22px);
       box-shadow: 0 6px 18px rgba(30, 20, 18, 0.05);
       display: flex;
       flex-direction: column;
@@ -505,14 +494,14 @@
     .site-footer {
       background: var(--crimson-dark);
       color: var(--cream);
-      padding: 34px 0;
+      padding: clamp(26px, 4vw, 34px) 0;
       border-top: 5px solid var(--amber);
       text-align: center;
     }
 
     .footer-brand {
       font-family: 'Archivo Black', sans-serif;
-      font-size: clamp(1rem, 2.2vw, 1.3rem);
+      font-size: clamp(0.95rem, 2.2vw, 1.3rem);
       letter-spacing: 0.04em;
       color: var(--amber);
       text-transform: uppercase;
@@ -528,6 +517,81 @@
       .hero-grid,
       .abstract-layout {
         grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .hero-banner::after {
+        width: 340px;
+        height: 340px;
+        right: -120px;
+        top: -100px;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .table-wrap {
+        overflow-x: visible;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+      }
+
+      table {
+        min-width: 0;
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      tbody tr {
+        display: block;
+        border: 1px solid var(--rule);
+        border-radius: 12px;
+        padding: 14px 16px;
+        box-shadow: 0 4px 12px rgba(30, 20, 18, 0.05);
+      }
+
+      tbody tr.row-parallel-am {
+        border-left: 5px solid var(--crimson);
+      }
+
+      tbody tr.row-parallel-pm {
+        border-left: 5px solid var(--accent-teal);
+      }
+
+      tbody tr.row-break {
+        border-left: 5px solid var(--amber);
+      }
+
+      td {
+        display: block;
+        padding: 4px 0;
+        border: none;
+      }
+
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 0.72rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--ink-muted);
+        margin-bottom: 2px;
+      }
+
+      td.time-cell {
+        white-space: normal;
+        font-size: 0.92rem;
+        color: var(--crimson-deep);
       }
     }
   </style>
@@ -538,29 +602,29 @@
     <div class="container">
       <div class="hero-grid">
         <div>
-<div class="brand-wordmark" aria-label="SOSIALISME 2026">
-  <span>S</span>
-  <svg class="starburst-fist" viewBox="0 0 100 100" role="img" aria-label="Penumbuk dalam bintang pecah">
-    <polygon
-      fill="#f4b852"
-      points="50,3 59,21 79,11 76,32 97,36 82,53 96,69 75,74 75,95 55,84 40,98 33,78 12,83 19,63 3,52 21,38 13,18 35,21"
-    />
-    <g fill="#c8231a">
-      <rect x="36" y="31" width="6.8" height="16" rx="3.4" />
-      <rect x="43.5" y="29" width="7.2" height="17.5" rx="3.6" />
-      <rect x="51.5" y="30" width="7" height="16.5" rx="3.5" />
-      <rect x="59" y="32.5" width="6.5" height="14.5" rx="3.2" />
-      <path d="M34.5 44.5 H65.5 C67.2 44.5 68 46 67.3 47.7 L63 59.5 C61.8 62.8 58.8 65 55 65 H42.5 C37.8 65 34.5 61.5 34.5 56.8 Z" />
-      <path d="M37 51.5 H56.5 C58.2 51.5 59 53.2 58.2 54.8 L56.2 58.8 H38 C36.8 58.8 36 57.9 36 56.7 V52.8 C36 52 36.5 51.5 37 51.5 Z" stroke="#f4b852" stroke-width="1.2" />
-      <path d="M41.5 64.5 H58.5 L57.5 87 H42.5 Z" />
-    </g>
-  </svg>
-  <span>SIALISME</span>
-  <span class="year-stack">
-    <span>20</span>
-    <span>26</span>
-  </span>
-</div>
+          <div class="brand-wordmark" aria-label="SOSIALISME 2026">
+            <span>S</span>
+            <svg class="starburst-fist" viewBox="0 0 100 100" role="img" aria-label="Penumbuk dalam bintang pecah">
+              <polygon
+                fill="#f4b852"
+                points="50,3 59,21 79,11 76,32 97,36 82,53 96,69 75,74 75,95 55,84 40,98 33,78 12,83 19,63 3,52 21,38 13,18 35,21"
+              />
+              <g fill="#c8231a">
+                <rect x="36" y="31" width="6.8" height="16" rx="3.4" />
+                <rect x="43.5" y="29" width="7.2" height="17.5" rx="3.6" />
+                <rect x="51.5" y="30" width="7" height="16.5" rx="3.5" />
+                <rect x="59" y="32.5" width="6.5" height="14.5" rx="3.2" />
+                <path d="M34.5 44.5 H65.5 C67.2 44.5 68 46 67.3 47.7 L63 59.5 C61.8 62.8 58.8 65 55 65 H42.5 C37.8 65 34.5 61.5 34.5 56.8 Z" />
+                <path d="M37 51.5 H56.5 C58.2 51.5 59 53.2 58.2 54.8 L56.2 58.8 H38 C36.8 58.8 36 57.9 36 56.7 V52.8 C36 52 36.5 51.5 37 51.5 Z" stroke="#f4b852" stroke-width="1.2" />
+                <path d="M41.5 64.5 H58.5 L57.5 87 H42.5 Z" />
+              </g>
+            </svg>
+            <span>SIALISME</span>
+            <span class="year-stack">
+              <span>20</span>
+              <span>26</span>
+            </span>
+          </div>
 
           <div class="multilingual-strip">
             <span>SOCIALISM.</span>
@@ -635,17 +699,15 @@
       <div class="container">
         <h2 class="section-heading" id="heading-aturcara">Aturcara Persidangan</h2>
 
-        <div class="parallel-guide">
-          <div class="parallel-box">
-            <span class="parallel-label">[Selari Pagi] Pilih Satu Sesi</span>
-            <span class="parallel-time">11:45 – 13:00</span>
-            <span class="parallel-choice">Bengkel 1A atau Bengkel 1B</span>
-          </div>
-          <div class="parallel-box pm">
-            <span class="parallel-label">[Selari Petang] Pilih Satu Sesi</span>
-            <span class="parallel-time">14:00 – 15:30</span>
-            <span class="parallel-choice">Panel 2A atau Panel 2B</span>
-          </div>
+        <div class="parallel-labels" aria-label="Label Sesi Selari">
+          <span class="parallel-label-pill">
+            <span class="parallel-label-tag">Selari Pagi</span>
+            <span>11:45 – 13:00: Pilih satu — Bengkel 1A atau Bengkel 1B</span>
+          </span>
+          <span class="parallel-label-pill pm">
+            <span class="parallel-label-tag">Selari Petang</span>
+            <span>14:00 – 15:30: Pilih satu — Panel 2A atau Panel 2B</span>
+          </span>
         </div>
 
         <div class="table-wrap">
@@ -660,26 +722,26 @@
             </thead>
             <tbody>
               <tr>
-                <td class="time-cell">08:00 – 09:00</td>
-                <td><span class="session-name">Pendaftaran</span></td>
-                <td class="topic-title">Kaunter Pendaftaran &amp; Daftar Masuk Peserta Dibuka</td>
-                <td><span class="dash-muted">—</span></td>
+                <td class="time-cell" data-label="Masa">08:00 – 09:00</td>
+                <td data-label="Sesi"><span class="session-name">Pendaftaran</span></td>
+                <td class="topic-title" data-label="Tajuk / Topik">Kaunter Pendaftaran &amp; Daftar Masuk Peserta Dibuka</td>
+                <td data-label="Panelis / Pembentang"><span class="dash-muted">—</span></td>
               </tr>
               <tr>
-                <td class="time-cell">09:10 – 09:30</td>
-                <td><span class="session-name">Pembukaan</span></td>
-                <td class="topic-title">Ucapan Pembukaan daripada SUA PSM</td>
-                <td>
+                <td class="time-cell" data-label="Masa">09:10 – 09:30</td>
+                <td data-label="Sesi"><span class="session-name">Pembukaan</span></td>
+                <td class="topic-title" data-label="Tajuk / Topik">Ucapan Pembukaan daripada SUA PSM</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Sivaranjani (PSM)</li>
                   </ul>
                 </td>
               </tr>
               <tr>
-                <td class="time-cell">09:30 – 11:30</td>
-                <td><span class="session-name">Panel 1</span></td>
-                <td class="topic-title">Kaum atau Solidariti: Kenapa Penyatuan Kelas Sukar dicapai di Malaysia?</td>
-                <td>
+                <td class="time-cell" data-label="Masa">09:30 – 11:30</td>
+                <td data-label="Sesi"><span class="session-name">Panel 1</span></td>
+                <td class="topic-title" data-label="Tajuk / Topik">Kaum atau Solidariti: Kenapa Penyatuan Kelas Sukar dicapai di Malaysia?</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Dr. Syaza Shukri (IIUM)</li>
                     <li>Cikgu Rahayu (Buku Jalanan Chow Kit)</li>
@@ -688,49 +750,49 @@
                 </td>
               </tr>
               <tr class="row-parallel-am">
-                <td class="time-cell">11:45 – 13:00</td>
-                <td>
+                <td class="time-cell" data-label="Masa">11:45 – 13:00</td>
+                <td data-label="Sesi">
                   <span class="session-name">Bengkel 1A</span>
                   <span class="tag-selari">Selari</span>
                 </td>
-                <td class="topic-title">Turun Padang 101</td>
-                <td>
+                <td class="topic-title" data-label="Tajuk / Topik">Turun Padang 101</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>S. Arutchelvan / Arul (PSM)</li>
                   </ul>
                 </td>
               </tr>
               <tr class="row-parallel-am">
-                <td class="time-cell">11:45 – 13:00</td>
-                <td>
+                <td class="time-cell" data-label="Masa">11:45 – 13:00</td>
+                <td data-label="Sesi">
                   <span class="session-name">Bengkel 1B</span>
                   <span class="tag-selari">Selari</span>
                 </td>
-                <td class="topic-title">Kesihatan Mental &amp; Kapitalisme</td>
-                <td>
+                <td class="topic-title" data-label="Tajuk / Topik">Kesihatan Mental &amp; Kapitalisme</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Dr. Christine Gabriel (PSM)</li>
                   </ul>
                 </td>
               </tr>
               <tr class="row-break">
-                <td class="time-cell">13:00 – 14:00</td>
-                <td><span class="session-name">Makan Tengah Hari</span></td>
-                <td class="topic-title">Ngopi Bersama PSM</td>
-                <td>
+                <td class="time-cell" data-label="Masa">13:00 – 14:00</td>
+                <td data-label="Sesi"><span class="session-name">Makan Tengah Hari</span></td>
+                <td class="topic-title" data-label="Tajuk / Topik">Ngopi Bersama PSM</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Soh Sook Hwa (PSM)</li>
                   </ul>
                 </td>
               </tr>
               <tr class="row-parallel-pm">
-                <td class="time-cell">14:00 – 15:30</td>
-                <td>
+                <td class="time-cell" data-label="Masa">14:00 – 15:30</td>
+                <td data-label="Sesi">
                   <span class="session-name">Panel 2A</span>
                   <span class="tag-selari">Selari</span>
                 </td>
-                <td class="topic-title">Kerja Berbeza, Nasib Sama: Susun atur pekerja gig &amp; informal di Malaysia</td>
-                <td>
+                <td class="topic-title" data-label="Tajuk / Topik">Kerja Berbeza, Nasib Sama: Susun atur pekerja gig &amp; informal di Malaysia</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Zulkifli Othman (GBBSEM)</li>
                     <li>Karl Rafiq Nadzarin (Aktivis Budaya)</li>
@@ -740,13 +802,13 @@
                 </td>
               </tr>
               <tr class="row-parallel-pm">
-                <td class="time-cell">14:00 – 15:30</td>
-                <td>
+                <td class="time-cell" data-label="Masa">14:00 – 15:30</td>
+                <td data-label="Sesi">
                   <span class="session-name">Panel 2B</span>
                   <span class="tag-selari">Selari</span>
                 </td>
-                <td class="topic-title">Pembangunan dan Masa Depan untuk Siapa?</td>
-                <td>
+                <td class="topic-title" data-label="Tajuk / Topik">Pembangunan dan Masa Depan untuk Siapa?</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Wong Chin Yoong (UTAR)</li>
                     <li>Dr. Jeyakumar Devaraj (PSM)</li>
@@ -755,16 +817,16 @@
                 </td>
               </tr>
               <tr class="row-break">
-                <td class="time-cell">15:30 – 16:00</td>
-                <td><span class="session-name">Rehat</span></td>
-                <td><span class="dash-muted">—</span></td>
-                <td><span class="dash-muted">—</span></td>
+                <td class="time-cell" data-label="Masa">15:30 – 16:00</td>
+                <td data-label="Sesi"><span class="session-name">Rehat</span></td>
+                <td data-label="Tajuk / Topik"><span class="dash-muted">—</span></td>
+                <td data-label="Panelis / Pembentang"><span class="dash-muted">—</span></td>
               </tr>
               <tr>
-                <td class="time-cell">16:00 – 17:30</td>
-                <td><span class="session-name">Panel 3</span></td>
-                <td class="topic-title">Membina Gabungan Progresif</td>
-                <td>
+                <td class="time-cell" data-label="Masa">16:00 – 17:30</td>
+                <td data-label="Sesi"><span class="session-name">Panel 3</span></td>
+                <td class="topic-title" data-label="Tajuk / Topik">Membina Gabungan Progresif</td>
+                <td data-label="Panelis / Pembentang">
                   <ul class="speaker-list">
                     <li>Dr. Khairil Izamin Ahmad (Univ. of Nottingham Malaysia)</li>
                     <li>Gandipan (PSM)</li>
